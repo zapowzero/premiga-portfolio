@@ -27,7 +27,7 @@ A desktop app that puts a company's everyday employee workflows in one place: lo
 
 ```bash
 pip install Pillow tkcalendar
-cd Proj/Submit
+cd software/company-management-system/Submit
 python login.py
 ```
 
