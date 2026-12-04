@@ -16,7 +16,7 @@ CSV_NAME = "US_Accidents_March23.csv"
 HERE = Path(__file__).resolve().parent
 # Places to look for the CSV, in order (first match wins)
 CANDIDATES = [
-    HERE / "data" / CSV_NAME,             # zapow dataviz/data/
+    HERE / "data" / CSV_NAME,             # data/road-accident-analysis/data/
     HERE.parent.parent / "datasets" / CSV_NAME,  # Desktop/datasets/ (next to "projects portfolio")
 ]
 if len(sys.argv) > 1:
