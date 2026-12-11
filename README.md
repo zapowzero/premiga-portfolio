@@ -12,7 +12,7 @@ I'm working towards **data engineering**. I like turning messy real-world data i
 
 | Area | Tools |
 |---|---|
-| Data | Python, pandas, NumPy, Matplotlib, scikit-learn, Google Colab |
+| Data | Python, SQL, DuckDB, ELT pipelines, data quality checks, pandas, NumPy, Matplotlib, scikit-learn, Google Colab |
 | Software | JavaScript, REST API, Django, SQLite, HTML/CSS, Tkinter, Git |
 | Data modelling & analysis | ER diagrams, Data Flow Diagrams, Context Diagrams |
 | Product & teamwork | Requirements (functional / non-functional), product backlog, Agile Scrum, user scenarios, personas, Figma, Lark |
@@ -20,6 +20,16 @@ I'm working towards **data engineering**. I like turning messy real-world data i
 ---
 
 ## Data projects
+
+### Thai Air Quality ELT Pipeline 🌫️
+An end-to-end **ELT pipeline** that collects hourly PM2.5 data for 4 Thai provinces (Bangkok, Khon Kaen, Bueng Kan, Chiang Mai) and turns it into daily summaries checked against Thailand's 24-hour PM2.5 standard (37.5 µg/m³).
+- **Extract:** calls the Open-Meteo Air Quality API and saves every response unchanged as a timestamped JSON file (raw landing zone)
+- **Load:** loads raw JSON into DuckDB; re-runs skip files already loaded (**idempotent**)
+- **Transform:** SQL models in layers, raw → staging → mart: unnests JSON, keeps only the latest version of each hour with `row_number()` (**deduplication**), drops nulls and forecast hours, then builds daily averages with over-standard and incomplete-day flags
+- **Data quality:** 5 automated checks (range, duplicates, missing provinces, freshness); the pipeline stops if any check fails
+- Finding: Bangkok's daily average rose from 19.5 to 40.6 µg/m³ over 4 days, going over the standard on the latest (still incomplete) day; Bueng Kan stayed around 10
+
+**Tech:** Python · DuckDB · SQL (window functions, JSON) · REST API  →  [`data/thai-air-quality-elt/`](data/thai-air-quality-elt/)
 
 ### Road accident analysis: US Accidents (Kaggle, 2016–2023) 📊
 Two questions answered from a large real-world dataset: *Where do accidents happen?* and *Which road features are linked to high-impact accidents?*

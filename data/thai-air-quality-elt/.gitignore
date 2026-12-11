@@ -1,0 +1,4 @@
+data/
+air.duckdb
+air.duckdb.wal
+__pycache__/
