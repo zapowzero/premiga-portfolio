@@ -1,9 +1,10 @@
 # Premiga Pengtap (Proud)
 
 Digital Media Engineering student (International Program) at **Khon Kaen University**, graduating 2028.
-I'm working towards **data engineering**. I like turning messy real-world data into something people can use, and I've led two student teams as project manager, so I'm used to gathering requirements and working with clients.
+I'm working towards **data analysis and data engineering**. I like turning messy real-world data into findings people can use, and I've led two student teams as project manager, so I'm used to gathering requirements and working with clients.
 
-**Looking for:** a Data Engineering / Data internship.
+**Looking for:** a Data Analyst / Data Engineering internship.
+**Start here:** data analysis → [`Road accident analysis`](data/road-accident-analysis/) · data engineering → [`Thai Air Quality ELT pipeline`](data/thai-air-quality-elt/)
 **Contact:** [premiga.peng@gmail.com](mailto:premiga.peng@gmail.com)
 
 ---
@@ -13,6 +14,7 @@ I'm working towards **data engineering**. I like turning messy real-world data i
 | Area | Tools |
 |---|---|
 | Data | Python, SQL, DuckDB, ELT pipelines, data quality checks, pandas, NumPy, Matplotlib, scikit-learn, Google Colab |
+| Cloud (AWS Academy labs) | S3, Glue, Athena, Redshift |
 | Software | JavaScript, REST API, Django, SQLite, HTML/CSS, Tkinter, Git |
 | Data modelling & analysis | ER diagrams, Data Flow Diagrams, Context Diagrams |
 | Product & teamwork | Requirements (functional / non-functional), product backlog, Agile Scrum, user scenarios, personas, Figma, Lark |
@@ -113,3 +115,9 @@ A site for browsing, searching and managing Paralympic athletes and events, with
 
 **My role:** Interaction design and UI components.
 📄 [Final report](team-projects/urban-green-scene-redesign/final-report.pdf)
+
+---
+
+## Certification
+
+- **AWS Academy Graduate: Data Engineering** (Oct 2026, 40 hours): [verify on Credly](https://www.credly.com/go/GyhAZTtF)
